@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/leader.dir/src/leader.cpp.o CMakeFiles/leader.dir/src/Kvstore.cpp.o CMakeFiles/leader.dir/src/threadpool.cpp.o CMakeFiles/leader.dir/src/Persistence.cpp.o CMakeFiles/leader.dir/src/Logger.cpp.o -o leader  -lpthread

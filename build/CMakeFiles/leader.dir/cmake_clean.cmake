@@ -1,0 +1,19 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/leader.dir/src/Kvstore.cpp.o"
+  "CMakeFiles/leader.dir/src/Kvstore.cpp.o.d"
+  "CMakeFiles/leader.dir/src/Logger.cpp.o"
+  "CMakeFiles/leader.dir/src/Logger.cpp.o.d"
+  "CMakeFiles/leader.dir/src/Persistence.cpp.o"
+  "CMakeFiles/leader.dir/src/Persistence.cpp.o.d"
+  "CMakeFiles/leader.dir/src/leader.cpp.o"
+  "CMakeFiles/leader.dir/src/leader.cpp.o.d"
+  "CMakeFiles/leader.dir/src/threadpool.cpp.o"
+  "CMakeFiles/leader.dir/src/threadpool.cpp.o.d"
+  "leader"
+  "leader.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/leader.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
