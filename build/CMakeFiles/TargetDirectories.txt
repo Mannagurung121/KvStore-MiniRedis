@@ -1,6 +1,0 @@
-/Users/himanan/Desktop/kvstore/build/CMakeFiles/kvserver.dir
-/Users/himanan/Desktop/kvstore/build/CMakeFiles/benchmark.dir
-/Users/himanan/Desktop/kvstore/build/CMakeFiles/leader.dir
-/Users/himanan/Desktop/kvstore/build/CMakeFiles/follower.dir
-/Users/himanan/Desktop/kvstore/build/CMakeFiles/edit_cache.dir
-/Users/himanan/Desktop/kvstore/build/CMakeFiles/rebuild_cache.dir

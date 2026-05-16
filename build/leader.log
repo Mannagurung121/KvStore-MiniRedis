@@ -1,7 +1,0 @@
-[Sat May 16 12:39:37 2026] Client connected
-[Sat May 16 12:39:53 2026] GET name → (nil)
-[Sat May 16 12:39:58 2026] GET date → (nil)
-[Sat May 16 12:40:11 2026] SET name rahyul → OK
-[Sat May 16 12:40:26 2026] set city nepal → ERROR: Unknown command
-[Sat May 16 12:40:33 2026] SET city Nepal → OK
-[Sat May 16 12:40:39 2026] SET age 32 → OK

@@ -1,9 +1,0 @@
-[Sat May 16 12:40:11 2026] Connection received
-[Sat May 16 12:40:11 2026] [Replicated] SET name rahyul
-[Sat May 16 12:40:33 2026] Connection received
-[Sat May 16 12:40:33 2026] [Replicated] SET city Nepal
-[Sat May 16 12:40:39 2026] Connection received
-[Sat May 16 12:40:39 2026] [Replicated] SET age 32
-[Sat May 16 12:41:37 2026] Connection received
-[Sat May 16 12:41:46 2026] [Replicated] GET name
-[Sat May 16 12:42:13 2026] [Replicated] SET name rhoan
